@@ -19,7 +19,7 @@ await connectDB();
 await connectCloudinary();
 
 // Allow multiple origins
-const allowedOrigins = ['http://localhost:5173','https://mr-green-cart-frontend.vercel.app']
+const allowedOrigins = ['http://localhost:5173','https://mr-green-cart-frontend.vercel.app','https://mr-green-cart-backend.vercel.app']
 
 app.post('/stripe', express.raw({type: 'application/json'}), stripeWebhooks)
 
