@@ -1,6 +1,6 @@
 import { request, response } from "express";
 import Order from "../models/Order.js";
-import Product from "../models/product.js";
+import Product from "../models/Product.js";
 import stripe from "stripe";
 import User from "../models/User.js"
 
