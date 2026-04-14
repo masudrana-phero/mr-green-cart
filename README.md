@@ -5,9 +5,8 @@ A full-stack grocery delivery web application where users can browse products, a
 ---
 
 ## 🚀 Live Demo
-🔗 Live Site: https://your-live-link.vercel.app  
-🔗 Client Repo: https://github.com/your-client-link  
-🔗 Server Repo: https://github.com/your-server-link  
+🔗 Live Site: https://mr-green-cart-frontend.vercel.app
+🔗 Source Code Repo: https://github.com/masudrana-phero/mr-green-cart.git  
 
 ---
 
